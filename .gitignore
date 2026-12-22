@@ -1,0 +1,15 @@
+*
+!/.gitignore
+!/README.md
+!/Python/
+!/Python/*.md
+!/JavaScript/
+!/JavaScript/*.md
+!/Data-Analytics/
+!/Data-Analytics/*.md
+!/Business-Intelligence/
+!/Business-Intelligence/*.md
+!/International-Trade/
+!/International-Trade/*.md
+!/Mandarin/
+!/Mandarin/*.md
